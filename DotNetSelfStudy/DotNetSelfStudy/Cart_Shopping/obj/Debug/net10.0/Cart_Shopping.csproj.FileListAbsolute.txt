@@ -1,0 +1,17 @@
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Cart_Shopping\bin\Debug\net10.0\Cart_Shopping.exe
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Cart_Shopping\bin\Debug\net10.0\Cart_Shopping.deps.json
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Cart_Shopping\bin\Debug\net10.0\Cart_Shopping.runtimeconfig.json
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Cart_Shopping\bin\Debug\net10.0\Cart_Shopping.runtimeconfig.dev.json
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Cart_Shopping\bin\Debug\net10.0\Cart_Shopping.dll
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Cart_Shopping\bin\Debug\net10.0\Cart_Shopping.pdb
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Cart_Shopping\obj\Debug\net10.0\Cart_Shopping.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Cart_Shopping\obj\Debug\net10.0\Cart_Shopping.AssemblyInfoInputs.cache
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Cart_Shopping\obj\Debug\net10.0\Cart_Shopping.AssemblyInfo.cs
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Cart_Shopping\obj\Debug\net10.0\Cart_Shopping.csproj.CoreCompileInputs.cache
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Cart_Shopping\obj\Debug\net10.0\Cart_Shopping.sourcelink.json
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Cart_Shopping\obj\Debug\net10.0\Cart_Shopping.dll
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Cart_Shopping\obj\Debug\net10.0\refint\Cart_Shopping.dll
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Cart_Shopping\obj\Debug\net10.0\Cart_Shopping.pdb
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Cart_Shopping\obj\Debug\net10.0\Cart_Shopping.genruntimeconfig.cache
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Cart_Shopping\obj\Debug\net10.0\ref\Cart_Shopping.dll
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Cart_Shopping\obj\Debug\net10.0\Cart_Sho.BCDA7895.Up2Date

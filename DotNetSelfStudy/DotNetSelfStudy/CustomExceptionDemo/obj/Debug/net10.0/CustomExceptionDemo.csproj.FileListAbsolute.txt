@@ -1,0 +1,16 @@
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\CustomExceptionDemo\bin\Debug\net10.0\CustomExceptionDemo.exe
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\CustomExceptionDemo\bin\Debug\net10.0\CustomExceptionDemo.deps.json
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\CustomExceptionDemo\bin\Debug\net10.0\CustomExceptionDemo.runtimeconfig.json
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\CustomExceptionDemo\bin\Debug\net10.0\CustomExceptionDemo.runtimeconfig.dev.json
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\CustomExceptionDemo\bin\Debug\net10.0\CustomExceptionDemo.dll
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\CustomExceptionDemo\bin\Debug\net10.0\CustomExceptionDemo.pdb
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\CustomExceptionDemo\obj\Debug\net10.0\CustomExceptionDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\CustomExceptionDemo\obj\Debug\net10.0\CustomExceptionDemo.AssemblyInfoInputs.cache
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\CustomExceptionDemo\obj\Debug\net10.0\CustomExceptionDemo.AssemblyInfo.cs
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\CustomExceptionDemo\obj\Debug\net10.0\CustomExceptionDemo.csproj.CoreCompileInputs.cache
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\CustomExceptionDemo\obj\Debug\net10.0\CustomExceptionDemo.dll
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\CustomExceptionDemo\obj\Debug\net10.0\refint\CustomExceptionDemo.dll
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\CustomExceptionDemo\obj\Debug\net10.0\CustomExceptionDemo.pdb
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\CustomExceptionDemo\obj\Debug\net10.0\CustomExceptionDemo.genruntimeconfig.cache
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\CustomExceptionDemo\obj\Debug\net10.0\ref\CustomExceptionDemo.dll
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\CustomExceptionDemo\obj\Debug\net10.0\CustomEx.E5BD0AE4.Up2Date

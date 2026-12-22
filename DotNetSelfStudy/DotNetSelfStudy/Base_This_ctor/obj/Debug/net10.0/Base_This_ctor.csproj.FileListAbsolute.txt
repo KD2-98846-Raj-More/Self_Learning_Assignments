@@ -1,0 +1,17 @@
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Base_This_ctor\bin\Debug\net10.0\Base_This_ctor.exe
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Base_This_ctor\bin\Debug\net10.0\Base_This_ctor.deps.json
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Base_This_ctor\bin\Debug\net10.0\Base_This_ctor.runtimeconfig.json
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Base_This_ctor\bin\Debug\net10.0\Base_This_ctor.runtimeconfig.dev.json
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Base_This_ctor\bin\Debug\net10.0\Base_This_ctor.dll
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Base_This_ctor\bin\Debug\net10.0\Base_This_ctor.pdb
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Base_This_ctor\obj\Debug\net10.0\Base_This_ctor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Base_This_ctor\obj\Debug\net10.0\Base_This_ctor.AssemblyInfoInputs.cache
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Base_This_ctor\obj\Debug\net10.0\Base_This_ctor.AssemblyInfo.cs
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Base_This_ctor\obj\Debug\net10.0\Base_This_ctor.csproj.CoreCompileInputs.cache
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Base_This_ctor\obj\Debug\net10.0\Base_This_ctor.sourcelink.json
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Base_This_ctor\obj\Debug\net10.0\Base_This_ctor.dll
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Base_This_ctor\obj\Debug\net10.0\refint\Base_This_ctor.dll
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Base_This_ctor\obj\Debug\net10.0\Base_This_ctor.pdb
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Base_This_ctor\obj\Debug\net10.0\Base_This_ctor.genruntimeconfig.cache
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Base_This_ctor\obj\Debug\net10.0\ref\Base_This_ctor.dll
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\Base_This_ctor\obj\Debug\net10.0\Base_Thi.B85FFE31.Up2Date

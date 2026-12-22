@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Cart_Shopping/1.0.0": {
+        "runtime": {
+          "Cart_Shopping.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Cart_Shopping/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

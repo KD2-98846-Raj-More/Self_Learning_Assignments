@@ -1,0 +1,188 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MyowngitData\\DotNet_Practice\\SelfLearning_Soln\\SelfLerning_Soln\\SelfLerning_Soln\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93764771-5242-462B-ABB7-4296CB2C3728}|ORM_SQL_Generator\\ORM_SQL_Generator.csproj|d:\\myowngitdata\\dotnet_practice\\selflearning_soln\\selflerning_soln\\selflerning_soln\\orm_sql_generator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93764771-5242-462B-ABB7-4296CB2C3728}|ORM_SQL_Generator\\ORM_SQL_Generator.csproj|solutionrelative:orm_sql_generator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EAFD6FF-4DF8-4AD6-A076-939BAA879FEC}|FileLoggingSystem\\FileLoggingSystem.csproj|d:\\myowngitdata\\dotnet_practice\\selflearning_soln\\selflerning_soln\\selflerning_soln\\fileloggingsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EAFD6FF-4DF8-4AD6-A076-939BAA879FEC}|FileLoggingSystem\\FileLoggingSystem.csproj|solutionrelative:fileloggingsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{865597BE-873B-4A85-AF92-90A4C7717D1E}|ConsumeRESTAPI\\ConsumeRESTAPI.csproj|d:\\myowngitdata\\dotnet_practice\\selflearning_soln\\selflerning_soln\\selflerning_soln\\consumerestapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{865597BE-873B-4A85-AF92-90A4C7717D1E}|ConsumeRESTAPI\\ConsumeRESTAPI.csproj|solutionrelative:consumerestapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9664C3BC-CD8A-4D40-B1CD-1935A990C400}|JSONSerialization\\JSONSerialization.csproj|d:\\myowngitdata\\dotnet_practice\\selflearning_soln\\selflerning_soln\\selflerning_soln\\jsonserialization\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9664C3BC-CD8A-4D40-B1CD-1935A990C400}|JSONSerialization\\JSONSerialization.csproj|solutionrelative:jsonserialization\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D03083-C0EF-4E85-854A-7E17000DD793}|ObserverEventDemo\\ObserverEventDemo.csproj|d:\\myowngitdata\\dotnet_practice\\selflearning_soln\\selflerning_soln\\selflerning_soln\\observereventdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5D03083-C0EF-4E85-854A-7E17000DD793}|ObserverEventDemo\\ObserverEventDemo.csproj|solutionrelative:observereventdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{46DC43ED-D1EF-4597-9FA1-5D8C36D91E00}|ObserverInterfaceDemo\\ObserverInterfaceDemo.csproj|d:\\myowngitdata\\dotnet_practice\\selflearning_soln\\selflerning_soln\\selflerning_soln\\observerinterfacedemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46DC43ED-D1EF-4597-9FA1-5D8C36D91E00}|ObserverInterfaceDemo\\ObserverInterfaceDemo.csproj|solutionrelative:observerinterfacedemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE6B2C5E-2A80-4545-9C83-A8ACED006669}|InnerExceptionDemo\\InnerExceptionDemo.csproj|d:\\myowngitdata\\dotnet_practice\\selflearning_soln\\selflerning_soln\\selflerning_soln\\innerexceptiondemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE6B2C5E-2A80-4545-9C83-A8ACED006669}|InnerExceptionDemo\\InnerExceptionDemo.csproj|solutionrelative:innerexceptiondemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE385959-DB7C-492F-898B-2826E40B6AC6}|MultipleCatchBlockDemo\\MultipleCatchBlockDemo.csproj|d:\\myowngitdata\\dotnet_practice\\selflearning_soln\\selflerning_soln\\selflerning_soln\\multiplecatchblockdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE385959-DB7C-492F-898B-2826E40B6AC6}|MultipleCatchBlockDemo\\MultipleCatchBlockDemo.csproj|solutionrelative:multiplecatchblockdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E4BA072-824B-4BC0-B44A-C084F0DD544C}|CustomExceptionDemo\\CustomExceptionDemo.csproj|d:\\myowngitdata\\dotnet_practice\\selflearning_soln\\selflerning_soln\\selflerning_soln\\customexceptiondemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E4BA072-824B-4BC0-B44A-C084F0DD544C}|CustomExceptionDemo\\CustomExceptionDemo.csproj|solutionrelative:customexceptiondemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MyowngitData\\DotNet_Practice\\SelfLearning_Soln\\SelfLerning_Soln\\SelfLerning_Soln\\ORM_SQL_Generator\\Program.cs",
+              "RelativeDocumentMoniker": "ORM_SQL_Generator\\Program.cs",
+              "ToolTip": "D:\\MyowngitData\\DotNet_Practice\\SelfLearning_Soln\\SelfLerning_Soln\\SelfLerning_Soln\\ORM_SQL_Generator\\Program.cs",
+              "RelativeToolTip": "ORM_SQL_Generator\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:20:49.526Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MyowngitData\\DotNet_Practice\\SelfLearning_Soln\\SelfLerning_Soln\\SelfLerning_Soln\\FileLoggingSystem\\Program.cs",
+              "RelativeDocumentMoniker": "FileLoggingSystem\\Program.cs",
+              "ToolTip": "D:\\MyowngitData\\DotNet_Practice\\SelfLearning_Soln\\SelfLerning_Soln\\SelfLerning_Soln\\FileLoggingSystem\\Program.cs",
+              "RelativeToolTip": "FileLoggingSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:20:23.788Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MyowngitData\\DotNet_Practice\\SelfLearning_Soln\\SelfLerning_Soln\\SelfLerning_Soln\\ConsumeRESTAPI\\Program.cs",
+              "RelativeDocumentMoniker": "ConsumeRESTAPI\\Program.cs",
+              "ToolTip": "D:\\MyowngitData\\DotNet_Practice\\SelfLearning_Soln\\SelfLerning_Soln\\SelfLerning_Soln\\ConsumeRESTAPI\\Program.cs",
+              "RelativeToolTip": "ConsumeRESTAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:19:29.174Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MyowngitData\\DotNet_Practice\\SelfLearning_Soln\\SelfLerning_Soln\\SelfLerning_Soln\\JSONSerialization\\Program.cs",
+              "RelativeDocumentMoniker": "JSONSerialization\\Program.cs",
+              "ToolTip": "D:\\MyowngitData\\DotNet_Practice\\SelfLearning_Soln\\SelfLerning_Soln\\SelfLerning_Soln\\JSONSerialization\\Program.cs",
+              "RelativeToolTip": "JSONSerialization\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:17:37.373Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MyowngitData\\DotNet_Practice\\SelfLearning_Soln\\SelfLerning_Soln\\SelfLerning_Soln\\ObserverEventDemo\\Program.cs",
+              "RelativeDocumentMoniker": "ObserverEventDemo\\Program.cs",
+              "ToolTip": "D:\\MyowngitData\\DotNet_Practice\\SelfLearning_Soln\\SelfLerning_Soln\\SelfLerning_Soln\\ObserverEventDemo\\Program.cs",
+              "RelativeToolTip": "ObserverEventDemo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:08:23.384Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MyowngitData\\DotNet_Practice\\SelfLearning_Soln\\SelfLerning_Soln\\SelfLerning_Soln\\ObserverInterfaceDemo\\Program.cs",
+              "RelativeDocumentMoniker": "ObserverInterfaceDemo\\Program.cs",
+              "ToolTip": "D:\\MyowngitData\\DotNet_Practice\\SelfLearning_Soln\\SelfLerning_Soln\\SelfLerning_Soln\\ObserverInterfaceDemo\\Program.cs",
+              "RelativeToolTip": "ObserverInterfaceDemo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:07:14.221Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MyowngitData\\DotNet_Practice\\SelfLearning_Soln\\SelfLerning_Soln\\SelfLerning_Soln\\InnerExceptionDemo\\Program.cs",
+              "RelativeDocumentMoniker": "InnerExceptionDemo\\Program.cs",
+              "ToolTip": "D:\\MyowngitData\\DotNet_Practice\\SelfLearning_Soln\\SelfLerning_Soln\\SelfLerning_Soln\\InnerExceptionDemo\\Program.cs",
+              "RelativeToolTip": "InnerExceptionDemo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:04:31.438Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MyowngitData\\DotNet_Practice\\SelfLearning_Soln\\SelfLerning_Soln\\SelfLerning_Soln\\MultipleCatchBlockDemo\\Program.cs",
+              "RelativeDocumentMoniker": "MultipleCatchBlockDemo\\Program.cs",
+              "ToolTip": "D:\\MyowngitData\\DotNet_Practice\\SelfLearning_Soln\\SelfLerning_Soln\\SelfLerning_Soln\\MultipleCatchBlockDemo\\Program.cs",
+              "RelativeToolTip": "MultipleCatchBlockDemo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:01:28.371Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MyowngitData\\DotNet_Practice\\SelfLearning_Soln\\SelfLerning_Soln\\SelfLerning_Soln\\CustomExceptionDemo\\Program.cs",
+              "RelativeDocumentMoniker": "CustomExceptionDemo\\Program.cs",
+              "ToolTip": "D:\\MyowngitData\\DotNet_Practice\\SelfLearning_Soln\\SelfLerning_Soln\\SelfLerning_Soln\\CustomExceptionDemo\\Program.cs",
+              "RelativeToolTip": "CustomExceptionDemo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T16:57:03.347Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 873,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

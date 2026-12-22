@@ -1,0 +1,17 @@
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\_Static_Ctor_Inst_Ctor\bin\Debug\net10.0\_Static_Ctor_Inst_Ctor.exe
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\_Static_Ctor_Inst_Ctor\bin\Debug\net10.0\_Static_Ctor_Inst_Ctor.deps.json
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\_Static_Ctor_Inst_Ctor\bin\Debug\net10.0\_Static_Ctor_Inst_Ctor.runtimeconfig.json
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\_Static_Ctor_Inst_Ctor\bin\Debug\net10.0\_Static_Ctor_Inst_Ctor.runtimeconfig.dev.json
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\_Static_Ctor_Inst_Ctor\bin\Debug\net10.0\_Static_Ctor_Inst_Ctor.dll
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\_Static_Ctor_Inst_Ctor\bin\Debug\net10.0\_Static_Ctor_Inst_Ctor.pdb
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\_Static_Ctor_Inst_Ctor\obj\Debug\net10.0\_Static_Ctor_Inst_Ctor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\_Static_Ctor_Inst_Ctor\obj\Debug\net10.0\_Static_Ctor_Inst_Ctor.AssemblyInfoInputs.cache
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\_Static_Ctor_Inst_Ctor\obj\Debug\net10.0\_Static_Ctor_Inst_Ctor.AssemblyInfo.cs
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\_Static_Ctor_Inst_Ctor\obj\Debug\net10.0\_Static_Ctor_Inst_Ctor.csproj.CoreCompileInputs.cache
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\_Static_Ctor_Inst_Ctor\obj\Debug\net10.0\_Static_Ctor_Inst_Ctor.sourcelink.json
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\_Static_Ctor_Inst_Ctor\obj\Debug\net10.0\_Static_Ctor_Inst_Ctor.dll
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\_Static_Ctor_Inst_Ctor\obj\Debug\net10.0\refint\_Static_Ctor_Inst_Ctor.dll
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\_Static_Ctor_Inst_Ctor\obj\Debug\net10.0\_Static_Ctor_Inst_Ctor.pdb
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\_Static_Ctor_Inst_Ctor\obj\Debug\net10.0\_Static_Ctor_Inst_Ctor.genruntimeconfig.cache
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\_Static_Ctor_Inst_Ctor\obj\Debug\net10.0\ref\_Static_Ctor_Inst_Ctor.dll
+C:\Users\nikit\OneDrive\Desktop\MyOwngitData\SelfLerning_C-\SelfLerning_Soln\_Static_Ctor_Inst_Ctor\obj\Debug\net10.0\_Static_.40D82B9B.Up2Date

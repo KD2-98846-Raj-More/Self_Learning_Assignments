@@ -1,0 +1,16 @@
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\ObserverEventDemo\bin\Debug\net10.0\ObserverEventDemo.exe
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\ObserverEventDemo\bin\Debug\net10.0\ObserverEventDemo.deps.json
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\ObserverEventDemo\bin\Debug\net10.0\ObserverEventDemo.runtimeconfig.json
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\ObserverEventDemo\bin\Debug\net10.0\ObserverEventDemo.runtimeconfig.dev.json
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\ObserverEventDemo\bin\Debug\net10.0\ObserverEventDemo.dll
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\ObserverEventDemo\bin\Debug\net10.0\ObserverEventDemo.pdb
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\ObserverEventDemo\obj\Debug\net10.0\ObserverEventDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\ObserverEventDemo\obj\Debug\net10.0\ObserverEventDemo.AssemblyInfoInputs.cache
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\ObserverEventDemo\obj\Debug\net10.0\ObserverEventDemo.AssemblyInfo.cs
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\ObserverEventDemo\obj\Debug\net10.0\ObserverEventDemo.csproj.CoreCompileInputs.cache
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\ObserverEventDemo\obj\Debug\net10.0\ObserverEventDemo.dll
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\ObserverEventDemo\obj\Debug\net10.0\refint\ObserverEventDemo.dll
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\ObserverEventDemo\obj\Debug\net10.0\ObserverEventDemo.pdb
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\ObserverEventDemo\obj\Debug\net10.0\ObserverEventDemo.genruntimeconfig.cache
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\ObserverEventDemo\obj\Debug\net10.0\ref\ObserverEventDemo.dll
+C:\Users\hp\Downloads\SelfLerning_Soln\SelfLerning_Soln\ObserverEventDemo\obj\Debug\net10.0\Observer.C4D5630D.Up2Date

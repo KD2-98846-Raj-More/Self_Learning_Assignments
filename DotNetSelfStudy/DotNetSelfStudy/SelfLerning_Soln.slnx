@@ -1,0 +1,25 @@
+<Solution>
+  <Project Path="Base_This_ctor/Base_This_ctor.csproj" />
+  <Project Path="Cart_Shopping/Cart_Shopping.csproj" />
+  <Project Path="ConsumeRESTAPI/ConsumeRESTAPI.csproj" Id="865597be-873b-4a85-af92-90a4c7717d1e" />
+  <Project Path="CustomExceptionDemo/CustomExceptionDemo.csproj" Id="2e4ba072-824b-4bc0-b44a-c084f0dd544c" />
+  <Project Path="Dictionary/Dictionary.csproj" />
+  <Project Path="FileLoggingSystem/FileLoggingSystem.csproj" Id="6eafd6ff-4df8-4ad6-a076-939baa879fec" />
+  <Project Path="Generic_IComparable/Generic_IComparable.csproj" />
+  <Project Path="Generic_IComparer/Generic_IComparer.csproj" />
+  <Project Path="HashSet/HashSet.csproj" />
+  <Project Path="InnerExceptionDemo/InnerExceptionDemo.csproj" Id="be6b2c5e-2a80-4545-9c83-a8aced006669" />
+  <Project Path="JSONSerialization/JSONSerialization.csproj" Id="9664c3bc-cd8a-4d40-b1cd-1935a990c400" />
+  <Project Path="Mthode_Using_New/Mthode_Using_New.csproj" />
+  <Project Path="MultipleCatchBlockDemo/MultipleCatchBlockDemo.csproj" Id="de385959-db7c-492f-898b-2826e40b6ac6" />
+  <Project Path="ObserverEventDemo/ObserverEventDemo.csproj" Id="a5d03083-c0ef-4e85-854a-7e17000dd793" />
+  <Project Path="ObserverInterfaceDemo/ObserverInterfaceDemo.csproj" Id="46dc43ed-d1ef-4597-9fa1-5d8c36d91e00" />
+  <Project Path="ORM_SQL_Generator/ORM_SQL_Generator.csproj" Id="93764771-5242-462b-abb7-4296cb2c3728" />
+  <Project Path="Queue/Queue.csproj" />
+  <Project Path="Singleton_Pattrn/Singleton_Pattrn.csproj" />
+  <Project Path="Stack/Stack.csproj" />
+  <Project Path="Template_Method/Template_Method.csproj" />
+  <Project Path="Using_List/Using_List.csproj" />
+  <Project Path="_MethodOverriding/_MethodOverriding.csproj" />
+  <Project Path="_Static_Ctor_Inst_Ctor/_Static_Ctor_Inst_Ctor.csproj" />
+</Solution>
